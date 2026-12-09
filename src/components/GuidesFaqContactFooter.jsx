@@ -8,7 +8,6 @@ import {
   MapPin,
   Instagram,
   ArrowRight,
-  ShieldCheck,
   X,
 } from 'lucide-react';
 import {
@@ -16,6 +15,7 @@ import {
   FAQ_LIST,
   WHATSAPP_URL,
   PHONE_DISPLAY,
+  PHONE_TEL,
   CONTACT_EMAIL,
   INSTAGRAM_HANDLE,
   INSTAGRAM_URL,
@@ -181,29 +181,14 @@ export default function GuidesFaqContactFooter() {
             <div className="footer-col">
               <div
                 style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: 10,
-                  fontSize: '1.25rem',
-                  fontWeight: 800,
-                  color: '#ffffff',
-                  marginBottom: 12,
+                  display: 'inline-flex',
+                  background: '#ffffff',
+                  padding: '6px 14px',
+                  borderRadius: 10,
+                  marginBottom: 14,
                 }}
               >
-                <span
-                  style={{
-                    width: 32,
-                    height: 32,
-                    borderRadius: 8,
-                    background: '#770aaa',
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                  }}
-                >
-                  <ShieldCheck size={18} />
-                </span>
-                InsurePath.in
+                <img src="/images/logo.png" alt="InsurePath" style={{ height: 34, width: 'auto' }} />
               </div>
               <p style={{ fontSize: '0.88rem', color: 'rgba(255,255,255,0.78)', marginBottom: 12 }}>
                 Health insurance advisory, Kerala. Authorised agent of Star Health and Allied
@@ -267,7 +252,7 @@ export default function GuidesFaqContactFooter() {
               <h4>Contact</h4>
               <ul>
                 <li>
-                  <a href={`tel:+919947754284`}>{PHONE_DISPLAY}</a>
+                  <a href={PHONE_TEL}>{PHONE_DISPLAY}</a>
                 </li>
                 <li>
                   <a href={WHATSAPP_URL} target="_blank" rel="noreferrer">

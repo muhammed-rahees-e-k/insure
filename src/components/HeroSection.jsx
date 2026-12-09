@@ -1,24 +1,8 @@
 import { useEffect, useState } from 'react';
-import {
-  Users,
-  HeartHandshake,
-  Globe,
-  ShieldCheck,
-  Pause,
-  Play,
-  ArrowRight,
-  MessageCircle,
-} from 'lucide-react';
+import { Pause, Play, ArrowRight, MessageCircle } from 'lucide-react';
 import { HERO_SLIDES, WHATSAPP_URL } from '../data/siteData';
 
 const COVER_OPTIONS = ['Family', 'Self', 'Parents', 'Port'];
-
-function SlideIcon({ iconKey }) {
-  if (iconKey === 'senior') return <HeartHandshake size={26} />;
-  if (iconKey === 'pravasi') return <Globe size={26} />;
-  if (iconKey === 'claim') return <ShieldCheck size={26} />;
-  return <Users size={26} />;
-}
 
 export default function HeroSection() {
   const [activeSlide, setActiveSlide] = useState(0);
@@ -56,14 +40,21 @@ export default function HeroSection() {
 
   return (
     <section id="top" className="hero-section" aria-label="InsurePath highlights">
-      <div className="container">
+      <img
+        src={slide.image}
+        alt={slide.imageAlt}
+        className="hero-section-bg"
+      />
+      <div className="hero-section-scrim" aria-hidden="true" />
+
+      <div className="container hero-container">
         <div className="hero-trust-bar">
           <span className="hero-trust-badge">Star Health Insurance</span>
           <span>Authorised Agent · അംഗീകൃത ഏജന്റ് · InsurePath.in</span>
         </div>
 
         <div className="hero-grid">
-          <div className="hero-carousel">
+          <div className="hero-left">
             <div className="hero-slide-content">
               <span className="slide-pill">{slide.pill}</span>
               {activeSlide === 0 ? (
@@ -84,42 +75,26 @@ export default function HeroSection() {
               </a>
             </div>
 
-            <div>
-              <div className="hero-slide-visual">
-                <div className="hero-slide-visual-icon">
-                  <SlideIcon iconKey={slide.iconKey} />
-                </div>
-                <div>
-                  <div style={{ fontWeight: 700, fontSize: '0.96rem', marginBottom: 2 }}>
-                    {slide.visualTitle}
-                  </div>
-                  <div style={{ fontSize: '0.84rem', color: 'rgba(255,255,255,0.78)' }}>
-                    {slide.visualDesc}
-                  </div>
-                </div>
+            <div className="hero-controls">
+              <div className="slide-dots" role="tablist" aria-label="Hero slides">
+                {HERO_SLIDES.map((s, idx) => (
+                  <button
+                    key={s.id}
+                    type="button"
+                    className={`slide-dot ${idx === activeSlide ? 'active' : ''}`}
+                    onClick={() => setActiveSlide(idx)}
+                    aria-label={`Slide ${idx + 1}`}
+                  />
+                ))}
               </div>
-
-              <div className="hero-controls">
-                <div className="slide-dots" role="tablist" aria-label="Hero slides">
-                  {HERO_SLIDES.map((s, idx) => (
-                    <button
-                      key={s.id}
-                      type="button"
-                      className={`slide-dot ${idx === activeSlide ? 'active' : ''}`}
-                      onClick={() => setActiveSlide(idx)}
-                      aria-label={`Slide ${idx + 1}`}
-                    />
-                  ))}
-                </div>
-                <button
-                  type="button"
-                  className="pause-btn"
-                  onClick={() => setIsPaused((prev) => !prev)}
-                >
-                  {isPaused ? <Play size={13} /> : <Pause size={13} />}
-                  {isPaused ? 'Play slides' : 'Pause slides'}
-                </button>
-              </div>
+              <button
+                type="button"
+                className="pause-btn"
+                onClick={() => setIsPaused((prev) => !prev)}
+                aria-label={isPaused ? 'Play slides' : 'Pause slides'}
+              >
+                {isPaused ? <Play size={13} /> : <Pause size={13} />}
+              </button>
             </div>
           </div>
 
@@ -155,7 +130,7 @@ export default function HeroSection() {
                 <span className="phone-prefix">+91</span>
                 <input
                   type="tel"
-                  placeholder="മൊബൈൽ നമ്പർ · Mobile number"
+                  placeholder="മൊബൈൽ നമ്പർ · Mobile"
                   value={mobile}
                   onChange={(e) => setMobile(e.target.value)}
                   required
@@ -169,7 +144,7 @@ export default function HeroSection() {
                 min="1"
                 max="100"
                 className="form-input"
-                placeholder="മുതിർന്ന അംഗത്തിന്റെ പ്രായം · Eldest member's age"
+                placeholder="മുതിർന്ന അംഗത്തിന്റെ പ്രായം · Age"
                 value={age}
                 onChange={(e) => setAge(e.target.value)}
                 required

@@ -1,7 +1,7 @@
-export const WHATSAPP_NUMBER = '919947754284';
+export const WHATSAPP_NUMBER = '917510538468';
 export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
-export const PHONE_DISPLAY = '+91 99477 54284';
-export const PHONE_TEL = 'tel:+919947754284';
+export const PHONE_DISPLAY = '+91 75105 38468';
+export const PHONE_TEL = 'tel:+917510538468';
 export const CONTACT_EMAIL = 'contact@insurepath.in';
 export const INSTAGRAM_HANDLE = '@insurepath.in';
 export const INSTAGRAM_URL = 'https://www.instagram.com/insurepath.in/';
@@ -17,6 +17,8 @@ export const HERO_SLIDES = [
     visualTitle: 'കേരളത്തിലെ കുടുംബങ്ങൾക്ക് സമ്പൂർണ്ണ ആരോഗ്യ സുരക്ഷ',
     visualDesc: 'ഒരൊറ്റ പോളിസിയിൽ ഭാര്യ/ഭർത്താവ്, കുട്ടികൾ, മാതാപിതാക്കൾ എന്നിവർക്ക് സംരക്ഷണം.',
     iconKey: 'family',
+    image: '/images/hero-family.jpg',
+    imageAlt: 'കേരളത്തിലെ ഒരു കുടുംബം വീട്ടിൽ സന്തോഷത്തോടെ',
   },
   {
     id: 2,
@@ -28,6 +30,8 @@ export const HERO_SLIDES = [
     visualTitle: '60 വയസ്സിന് മുകളിലുള്ളവർക്ക് പ്രത്യേക പരിരക്ഷ',
     visualDesc: 'നിലവിലുള്ള അസുഖങ്ങളും വെയിറ്റിംഗ് പീരിയഡും വ്യക്തമായി മനസ്സിലാക്കി തിരഞ്ഞെടുക്കാം.',
     iconKey: 'senior',
+    image: '/images/hero-senior.jpg',
+    imageAlt: 'കേരളീയ വീടിന്റെ വരാന്തയിൽ പ്രായമായ ദമ്പതികൾ',
   },
   {
     id: 3,
@@ -39,6 +43,8 @@ export const HERO_SLIDES = [
     visualTitle: 'പ്രവാസികൾക്കും എൻ.ആർ.ഐ കുടുംബങ്ങൾക്കും ലളിതമായ സേവനം',
     visualDesc: 'വിദേശത്തിരുന്ന് തന്നെ നാട്ടിലെ മാതാപിതാക്കൾക്കും കുടുംബത്തിനും പോളിസി എടുക്കാം.',
     iconKey: 'pravasi',
+    image: '/images/hero-pravasi.jpg',
+    imageAlt: 'ഗൾഫിൽ നിന്ന് നാട്ടിലെ മാതാപിതാക്കളോട് ഫോണിൽ സംസാരിക്കുന്ന പ്രവാസി',
   },
   {
     id: 4,
@@ -50,6 +56,8 @@ export const HERO_SLIDES = [
     visualTitle: 'ആശുപത്രി അഡ്മിഷൻ മുതൽ ക്ലെയിം സെറ്റിൽമെന്റ് വരെ',
     visualDesc: 'ക്യാഷ്ലെസ്സ്, റീഇംബേഴ്സ്മെന്റ് ക്ലെയിമുകളിൽ രേഖകളും നടപടികളും പറഞ്ഞുതരും.',
     iconKey: 'claim',
+    image: '/images/hero-claim.jpg',
+    imageAlt: 'ആശുപത്രിയിൽ ഒരു കുടുംബത്തിന് ക്ലെയിം വിവരങ്ങൾ വിശദീകരിക്കുന്ന ഏജന്റ്',
   },
 ];
 
@@ -321,7 +329,7 @@ export const GUIDES_LIST = [
 export const FAQ_LIST = [
   {
     q: 'Who is InsurePath in Kerala?',
-    a: 'InsurePath.in is an authorised health insurance advisory for Star Health and Allied Insurance Co. Ltd. in Kerala (Kottakkal branch). We provide free quotes and clear guidance in Malayalam and English via WhatsApp and phone (+91 99477 54284).',
+    a: 'InsurePath.in is an authorised health insurance advisory for Star Health and Allied Insurance Co. Ltd. in Kerala (Kottakkal branch). We provide free quotes and clear guidance in Malayalam and English via WhatsApp and phone (+91 75105 38468).',
   },
   {
     q: 'Can I pay Star Health insurance premium in EMI or instalments?',
@@ -341,6 +349,6 @@ export const FAQ_LIST = [
   },
   {
     q: 'How do I get a free Star Health insurance quote in Kerala?',
-    a: 'Fill out the quick or detailed quote form on InsurePath.in, or send a WhatsApp message to +91 99477 54284. We reply within 24 hours across all 14 districts of Kerala and for pravasis abroad.',
+    a: 'Fill out the quick or detailed quote form on InsurePath.in, or send a WhatsApp message to +91 75105 38468. We reply within 24 hours across all 14 districts of Kerala and for pravasis abroad.',
   },
 ];

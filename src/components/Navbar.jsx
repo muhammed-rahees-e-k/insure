@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Menu, X, ShieldCheck } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { WHATSAPP_URL } from '../data/siteData';
 
 export default function Navbar() {
@@ -26,24 +26,7 @@ export default function Navbar() {
       <header className="site-header">
         <div className="container navbar-inner">
           <a href="#top" className="brand-logo" aria-label="InsurePath.in Home">
-            <span
-              style={{
-                width: 36,
-                height: 36,
-                borderRadius: 10,
-                background: 'linear-gradient(135deg, #770aaa 0%, #1d1351 100%)',
-                display: 'inline-flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                color: '#ffffff',
-              }}
-            >
-              <ShieldCheck size={20} />
-            </span>
-            <span>
-              Insure<span className="accent">Path</span>
-              <span className="dot">.in</span>
-            </span>
+            <img src="/images/logo.png" alt="InsurePath" className="brand-logo-img" />
           </a>
 
           <nav aria-label="പ്രധാന മെനു">

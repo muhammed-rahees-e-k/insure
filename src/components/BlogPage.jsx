@@ -3,7 +3,6 @@ import {
   ArrowRight,
   ArrowUp,
   MessageCircle,
-  ShieldCheck,
   X,
   Menu,
 } from 'lucide-react';
@@ -42,24 +41,7 @@ export default function BlogPage() {
       <header className="site-header">
         <div className="container navbar-inner">
           <a href="/" className="brand-logo" aria-label="InsurePath.in – ഹോം">
-            <span
-              style={{
-                width: 36,
-                height: 36,
-                borderRadius: 10,
-                background: 'linear-gradient(135deg, #770aaa 0%, #1d1351 100%)',
-                display: 'inline-flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                color: '#ffffff',
-              }}
-            >
-              <ShieldCheck size={20} />
-            </span>
-            <span>
-              Insure<span className="accent">Path</span>
-              <span className="dot">.in</span>
-            </span>
+            <img src="/images/logo.png" alt="InsurePath" className="brand-logo-img" />
           </a>
 
           <nav aria-label="പ്രധാന മെനു">
@@ -353,8 +335,16 @@ export default function BlogPage() {
       <footer className="site-footer">
         <div className="container">
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 14 }}>
-            <a href="/" style={{ fontWeight: 800, fontSize: '1.2rem', color: '#ffffff' }}>
-              InsurePath.in
+            <a
+              href="/"
+              style={{
+                display: 'inline-flex',
+                background: '#ffffff',
+                padding: '6px 12px',
+                borderRadius: 10,
+              }}
+            >
+              <img src="/images/logo.png" alt="InsurePath" style={{ height: 32, width: 'auto' }} />
             </a>
           </div>
           <div className="footer-disclaimer" style={{ marginTop: 0 }}>
