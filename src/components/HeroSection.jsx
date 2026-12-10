@@ -40,11 +40,16 @@ export default function HeroSection() {
 
   return (
     <section id="top" className="hero-section" aria-label="InsurePath highlights">
-      <img
-        src={slide.image}
-        alt={slide.imageAlt}
-        className="hero-section-bg"
-      />
+      <div className="hero-bg-slider" aria-hidden="true">
+        {HERO_SLIDES.map((s, idx) => (
+          <img
+            key={s.id}
+            src={s.image}
+            alt={idx === activeSlide ? s.imageAlt : ''}
+            className={`hero-section-bg ${idx === activeSlide ? 'active' : ''}`}
+          />
+        ))}
+      </div>
       <div className="hero-section-scrim" aria-hidden="true" />
 
       <div className="container hero-container">
@@ -55,7 +60,7 @@ export default function HeroSection() {
 
         <div className="hero-grid">
           <div className="hero-left">
-            <div className="hero-slide-content">
+            <div key={slide.id} className="hero-slide-content">
               <span className="slide-pill">{slide.pill}</span>
               {activeSlide === 0 ? (
                 <h1>{slide.heading}</h1>
