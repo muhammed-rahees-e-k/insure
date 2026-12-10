@@ -13,6 +13,10 @@ import {
   PROCESS_HIGHLIGHTS,
   WHATSAPP_URL,
   PHONE_TEL,
+  AGENT_NAME,
+  AGENCY_CODE,
+  APPOINTMENT_DATE,
+  OFFICE_CODE,
 } from '../data/siteData';
 
 export default function FeaturedAboutProcess() {
@@ -91,7 +95,7 @@ export default function FeaturedAboutProcess() {
 
           <aside className="agent-card" aria-label="ഏജന്റ് വിവരങ്ങൾ · Agent details">
             <div className="agent-card-top">InsurePath.in · Health insurance advisory · Kerala</div>
-            <h3>InsurePath Advisory</h3>
+            <h3>{AGENT_NAME}</h3>
             <p className="agent-card-role">
               Authorised Agent, Star Health and Allied Insurance Co. Ltd.
             </p>
@@ -99,15 +103,15 @@ export default function FeaturedAboutProcess() {
             <div className="agent-meta-grid">
               <div className="agent-meta-item">
                 <span>ഏജൻസി കോഡ്</span>
-                <strong>SHABA0000854617</strong>
+                <strong>{AGENCY_CODE}</strong>
               </div>
               <div className="agent-meta-item">
                 <span>ബ്രാഞ്ച്</span>
-                <strong>കോട്ടക്കൽ (181323)</strong>
+                <strong>കോട്ടക്കൽ ({OFFICE_CODE})</strong>
               </div>
               <div className="agent-meta-item">
                 <span>ഏജന്റ് ആയത്</span>
-                <strong>2024 മുതൽ</strong>
+                <strong>{APPOINTMENT_DATE} മുതൽ</strong>
               </div>
               <div className="agent-meta-item">
                 <span>സ്ഥലം · ഭാഷ</span>

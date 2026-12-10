@@ -1,8 +1,14 @@
-export const WHATSAPP_NUMBER = '917510538468';
+export const WHATSAPP_NUMBER = '917594025707';
 export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
-export const PHONE_DISPLAY = '+91 75105 38468';
-export const PHONE_TEL = 'tel:+917510538468';
-export const CONTACT_EMAIL = 'contact@insurepath.in';
+export const PHONE_DISPLAY = '+91 85940 25707';
+export const PHONE_TEL = 'tel:+918594025707';
+export const SECONDARY_PHONE_DISPLAY = '+91 75940 25707';
+export const SECONDARY_PHONE_TEL = 'tel:+917594025707';
+export const CONTACT_EMAIL = 'rashidassociatesckd@gmail.com';
+export const AGENT_NAME = 'Muhammed Rashid Vakappatta';
+export const AGENCY_CODE = 'SHABA0000989967';
+export const APPOINTMENT_DATE = '17.03.2026';
+export const OFFICE_CODE = '181323';
 export const INSTAGRAM_HANDLE = '@insurepath.in';
 export const INSTAGRAM_URL = 'https://www.instagram.com/insurepath.in/';
 
@@ -329,7 +335,7 @@ export const GUIDES_LIST = [
 export const FAQ_LIST = [
   {
     q: 'Who is InsurePath in Kerala?',
-    a: 'InsurePath.in is an authorised health insurance advisory for Star Health and Allied Insurance Co. Ltd. in Kerala (Kottakkal branch). We provide free quotes and clear guidance in Malayalam and English via WhatsApp and phone (+91 75105 38468).',
+    a: 'InsurePath.in is an authorised health insurance advisory for Star Health and Allied Insurance Co. Ltd. in Kerala (Kottakkal branch). We provide free quotes and clear guidance in Malayalam and English via WhatsApp and phone (+91 85940 25707 / +91 75940 25707).',
   },
   {
     q: 'Can I pay Star Health insurance premium in EMI or instalments?',
@@ -349,6 +355,6 @@ export const FAQ_LIST = [
   },
   {
     q: 'How do I get a free Star Health insurance quote in Kerala?',
-    a: 'Fill out the quick or detailed quote form on InsurePath.in, or send a WhatsApp message to +91 75105 38468. We reply within 24 hours across all 14 districts of Kerala and for pravasis abroad.',
+    a: 'Fill out the quick or detailed quote form on InsurePath.in, or send a WhatsApp message to +91 75940 25707 (or call +91 85940 25707). We reply within 24 hours across all 14 districts of Kerala and for pravasis abroad.',
   },
 ];

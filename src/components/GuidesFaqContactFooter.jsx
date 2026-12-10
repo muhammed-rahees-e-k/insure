@@ -16,9 +16,12 @@ import {
   WHATSAPP_URL,
   PHONE_DISPLAY,
   PHONE_TEL,
+  SECONDARY_PHONE_DISPLAY,
+  SECONDARY_PHONE_TEL,
   CONTACT_EMAIL,
   INSTAGRAM_HANDLE,
   INSTAGRAM_URL,
+  AGENCY_CODE,
 } from '../data/siteData';
 
 export default function GuidesFaqContactFooter() {
@@ -123,7 +126,15 @@ export default function GuidesFaqContactFooter() {
                 <Phone size={15} style={{ verticalAlign: 'middle', marginRight: 6 }} />
                 ഫോൺ / WhatsApp
               </h3>
-              <div className="contact-val">{PHONE_DISPLAY}</div>
+              <div className="contact-val">
+                <a href={PHONE_TEL} style={{ color: 'inherit', textDecoration: 'none' }}>
+                  {PHONE_DISPLAY}
+                </a>
+                <br />
+                <a href={SECONDARY_PHONE_TEL} style={{ color: 'inherit', textDecoration: 'none' }}>
+                  {SECONDARY_PHONE_DISPLAY}
+                </a>
+              </div>
               <a
                 href={WHATSAPP_URL}
                 target="_blank"
@@ -205,7 +216,7 @@ export default function GuidesFaqContactFooter() {
                   fontWeight: 600,
                 }}
               >
-                Star Health Authorised Agent · SHABA0000854617
+                Star Health Authorised Agent · {AGENCY_CODE}
               </span>
             </div>
 
@@ -255,6 +266,9 @@ export default function GuidesFaqContactFooter() {
                   <a href={PHONE_TEL}>{PHONE_DISPLAY}</a>
                 </li>
                 <li>
+                  <a href={SECONDARY_PHONE_TEL}>{SECONDARY_PHONE_DISPLAY}</a>
+                </li>
+                <li>
                   <a href={WHATSAPP_URL} target="_blank" rel="noreferrer">
                     WhatsApp
                   </a>
@@ -273,7 +287,7 @@ export default function GuidesFaqContactFooter() {
 
           <div className="footer-disclaimer">
             InsurePath.in · Star Health and Allied Insurance Co. Ltd. (IRDAI Reg. No. 129)
-            അംഗീകൃത ഏജന്റ്, ഏജൻസി കോഡ് SHABA0000854617. ഇത് ഏജന്റിന്റെ വെബ്സൈറ്റാണ്, ഇൻഷുറൻസ്
+            അംഗീകൃത ഏജന്റ്, ഏജൻസി കോഡ് {AGENCY_CODE}. ഇത് ഏജന്റിന്റെ വെബ്സൈറ്റാണ്, ഇൻഷുറൻസ്
             കമ്പനിയുടെ ഔദ്യോഗിക വെബ്സൈറ്റ് അല്ല. ഇൻഷുറൻസ് എന്നത് അഭ്യർത്ഥനയുടെ വിഷയമാണ് (Insurance
             is the subject matter of solicitation). പോളിസി വാങ്ങുന്നതിന് മുമ്പ് പോളിസി രേഖകൾ
             ശ്രദ്ധാപൂർവ്വം വായിക്കുക. പ്രീമിയം പ്രായം, ആരോഗ്യസ്ഥിതി, കവറേജ് എന്നിവ അനുസരിച്ച്

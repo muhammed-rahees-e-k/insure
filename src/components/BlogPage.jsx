@@ -17,7 +17,7 @@ import {
   GUIDE_CLAIM_DOCS,
   GUIDE_OFFICE_POINTS,
 } from '../data/blogData';
-import { WHATSAPP_URL } from '../data/siteData';
+import { AGENCY_CODE, WHATSAPP_URL } from '../data/siteData';
 
 export default function BlogPage() {
   const [selectedPost, setSelectedPost] = useState(null);
@@ -349,7 +349,7 @@ export default function BlogPage() {
           </div>
           <div className="footer-disclaimer" style={{ marginTop: 0 }}>
             InsurePath.in · Star Health and Allied Insurance Co. Ltd. (IRDAI Reg. No. 129)
-            അംഗീകൃത ഏജന്റ്, ഏജൻസി കോഡ് SHABA0000854617. ഈ ലേഖനങ്ങൾ പൊതുവായ അറിവിന് വേണ്ടി
+            അംഗീകൃത ഏജന്റ്, ഏജൻസി കോഡ് {AGENCY_CODE}. ഈ ലേഖനങ്ങൾ പൊതുവായ അറിവിന് വേണ്ടി
             മാത്രമാണ്. കവറേജ്, നിബന്ധനകൾ, ഒഴിവാക്കലുകൾ എന്നിവയ്ക്ക് പോളിസി വേഡിംഗ് / സെയിൽസ്
             ബ്രോഷർ ശ്രദ്ധാപൂർവ്വം വായിക്കുക. ഇൻഷുറൻസ് അഭ്യർത്ഥനയുടെ വിഷയമാണ്.
           </div>
